@@ -1,0 +1,14 @@
+var number = 10;
+console.log(number);
+var number = 20;
+console.log(number);
+let marks = 90;
+console.log(marks);
+let city = "hyderabad";
+console.log(city);
+let number2 = 20;
+console.log(number2);
+let number1 = 30;
+console.log(number1);
+const country = "India";
+console.log(country);
